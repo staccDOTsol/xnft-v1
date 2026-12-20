@@ -1,0 +1,13 @@
+[package]
+name = "lping-xnft"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "1:1 Coral xNFT (xnft5aaTo…) manifest validator, base58 pubkey checks, and PDA seed constants for Swig Wallet v1."
+repository = "https://github.com/staccDOTsol/xnft-v1"
+homepage = "https://wallet.lping.fun"
+keywords = ["solana", "xnft", "backpack", "swig"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

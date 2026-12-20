@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lping-xnft"
+version = "1.0.0"
+description = "1:1 Coral xNFT (xnft5aaTo…) manifest validator, base58 tools, and Swig TransactionV1 (0x81) bridge spec."
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.9"
+keywords = ["solana", "xnft", "backpack", "swig", "lping"]
+
+[project.urls]
+Homepage = "https://wallet.lping.fun"
+Repository = "https://github.com/staccDOTsol/xnft-v1"
+
+[project.scripts]
+lping-xnft = "lping_xnft.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

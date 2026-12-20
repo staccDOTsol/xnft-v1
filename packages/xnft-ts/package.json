@@ -1,0 +1,48 @@
+{
+  "name": "@lping/xnft",
+  "version": "1.0.0",
+  "description": "1:1 Coral xNFT (xnft5aaTo…) spec, manifest validator, PDA derivations, and Swig TransactionV1 (0x81) bridge SDK.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "lping-xnft": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "test": "npm run build && node --test dist/index.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/staccDOTsol/xnft-v1.git",
+    "directory": "packages/xnft-ts"
+  },
+  "keywords": [
+    "solana",
+    "xnft",
+    "backpack",
+    "swig",
+    "wallet-standard",
+    "simd-0385",
+    "lping"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,32 @@
+name: xNFT v1 CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: TypeScript SDK & Registry Validation
+        run: |
+          cd packages/xnft-ts
+          npm install
+          npm test
+          for f in ../../registry/*.xnft.json; do
+            node dist/cli.js validate "$f"
+          done
+      - name: Python SDK tests
+        run: |
+          PYTHONPATH=packages/xnft-py/src python3 -m unittest discover -s packages/xnft-py/tests -v
+      - name: Rust crate tests
+        run: |
+          cd crates/xnft-rs
+          cargo test

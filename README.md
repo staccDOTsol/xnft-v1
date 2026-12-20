@@ -6,9 +6,9 @@ Preserves the upstream Anchor program (`programs/`), protocol docs (`docs/`), Ru
 
 | Surface | Path | Package | Status |
 |---|---|---|---|
-| **TypeScript SDK & CLI** | `packages/xnft-ts/` | `@lping/xnft` | Built, tested, packed (ready for `NPM_TOKEN`) |
-| **Python SDK & CLI** | `packages/xnft-py/` | `lping-xnft` | Built, tested, sdist packed (ready for `PYPI_API_TOKEN`) |
-| **Rust Crate** | `crates/xnft-rs/` | `lping-xnft` | Built, tested, packaged (ready for `CARGO_REGISTRY_TOKEN`) |
+| **TypeScript SDK & CLI** | `packages/xnft-ts/` | [`lping-xnft`](https://www.npmjs.com/package/lping-xnft) | **LIVE `1.0.0`** |
+| **Python SDK & CLI** | `packages/xnft-py/` | [`lping-xnft`](https://pypi.org/project/lping-xnft/1.0.0/) | **LIVE `1.0.0`** |
+| **Rust Crate** | `crates/xnft-rs/` | [`lping-xnft`](https://crates.io/crates/lping-xnft) | **LIVE `1.0.0`** |
 | **Live App Registry** | `registry/` | 35 Coral `*.xnft.json` manifests | Validated in CI (`30` embeddable, `5` pop-out) |
 | **Wallet Runtime** | [`wallet.lping.fun`](https://wallet.lping.fun) | Swig Wallet (lping) | Chrome/Brave & Firefox MV3 + PWA |
 

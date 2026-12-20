@@ -1,7 +1,7 @@
 {
-  "name": "@lping/xnft",
+  "name": "lping-xnft",
   "version": "1.0.0",
-  "description": "1:1 Coral xNFT (xnft5aaTo…) spec, manifest validator, PDA derivations, and Swig TransactionV1 (0x81) bridge SDK.",
+  "description": "1:1 Coral xNFT (xnft5aaTo\u2026) spec, manifest validator, PDA derivations, and Swig TransactionV1 (0x81) bridge SDK.",
   "license": "GPL-3.0-or-later",
   "type": "module",
   "main": "./dist/index.js",
@@ -26,7 +26,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/staccDOTsol/xnft-v1.git",
+    "url": "git+https://github.com/staccDOTsol/xnft-v1.git",
     "directory": "packages/xnft-ts"
   },
   "keywords": [

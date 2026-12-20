@@ -21,5 +21,13 @@ Preserves the upstream Anchor program (`programs/`), protocol docs (`docs/`), Ru
    - Rust: `cd crates/xnft-rs && cargo test`
 4. Open a PR — GitHub Actions CI validates every manifest automatically.
 
+
+## Free-Market Policy (Zero Approval Gate)
+There is **no editorial or curator approval gate** on xNFT listings.
+- Any schema-valid PR (`kind`, `name`, `description <= 40`, safe `https://` entrypoint, valid base58 `programIds`) qualifies automatically — CI only enforces structural/XSS safety.
+- Swig Wallet also lets users load **any arbitrary `https://` URL or `*.xnft.json` manifest** directly without listing first.
+- Marketplace trust & ranking are governed by Coral's **permissionless on-chain review system** on mainnet **`xnft5aaToUM4UFETUQfj7NUDUBdvYHTVhNFThEYTm55`**:
+  - PDA: `["review", xnft, author]` (`create_review`, 1–5 rating, master token prevents self-reviews by the xNFT owner).
+
 ## License
 GNU General Public License v3.0 (see [LICENSE](./LICENSE)). Original Coral protocol copyright © 2023 Blue Coral, Inc.
